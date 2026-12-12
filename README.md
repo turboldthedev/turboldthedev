@@ -9,18 +9,6 @@
 
 <p align="left"> <a href="https://twitter.com/" target="blank"><img src="https://img.shields.io/twitter/follow/?logo=twitter&style=for-the-badge" alt="" /></a> </p>
 
-- 🔭 I’m currently working on [Materialbank JP](https://www.materialbank.eu/)
-
-- 🌱 I’m currently learning **AWS Cloud Computing**
-
-- 👯 I’m looking to collaborate on [Suray.io](https://www.suray.io/)
-
-- 👨‍💻 All of my projects are available at [https://turbold-portfolio-49.vercel.app/](https://turbold-portfolio-49.vercel.app/)
-
-- 💬 Ask me about **react, next.js, javascript, typescript**
-
-- 📫 How to reach me **turbolddev@gmail.com**
-
 <h3 align="left">Connect with me:</h3>
 <p align="left">
 <a href="https://fb.com/turboldthedev" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/facebook.svg" alt="turboldthedev" height="30" width="40" /></a>
